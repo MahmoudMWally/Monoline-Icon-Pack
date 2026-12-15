@@ -1,0 +1,82 @@
+# Icon Names
+
+## Websites and Services
+
+- MDBList
+- Behance
+- IKEA
+- Nuvio
+- Stremio
+- Envato Elements
+- GraphicRiver
+- Shutterstock
+- Creative Market
+- Canva
+- Magnific
+- DeviantArt
+- Linktree
+- WeTransfer
+- XSNews
+- Community Scripts
+- selfh.st
+- noon
+- Amazon
+- Homepage
+- TorBox
+- Seedhost
+- GitHub
+- Dashboard Icons
+- AllDebrid
+- Yandex
+- Reddit
+- Gemini
+- ChatGPT
+- Claude
+
+## Homelab Apps
+
+- AdGuard Home
+- AIOStreams
+- autobrr
+- Bazarr
+- Bookshelf
+- Cleanuparr
+- Cloudflared
+- Cloudflared (Alt)
+- Dockge
+- Firefly
+- Grafana
+- Home Assistant
+- Immich
+- InfluxDB
+- JDownloader
+- Jellyfin
+- Jellystat
+- Linux Updates
+- MeTube
+- MyJDownloader
+- NextExplorer
+- NPMplus
+- ntfy
+- Plex
+- Portainer
+- PriceBuddy
+- Prometheus
+- Prowlarr
+- Proxmox
+- qBittorrent (Round)
+- Quantum
+- Radarr
+- RDT Client
+- SABnzbd
+- Seerr
+- SFTPGo
+- Shlink
+- Sonarr
+- SubSyncarr
+- Syncthing
+- Tailscale
+- Tdarr
+- Themerr
+- TP-Link
+- Uptime Kuma
