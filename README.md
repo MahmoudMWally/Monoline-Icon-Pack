@@ -25,15 +25,9 @@ Feel free to submit an issue with an icon request. The current list of supported
 
 Using Adobe Illustrator I exclusively rely on vector graphics for a sharp look. If I'm unable to find a crisp SVG file, I remake the logo so that it looks as close as possible to the original. In many cases, icons for Tizen Tube, ProjectIvy and Button Remapper were redesigned from the ground up because I couldn't find an appropriate SVG or the PNG file was not of a sufficiently high resolution. The Smarttube icon was given a small facelift.
 
-### Other sources include:
-
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page)
-- [Simple Icons](https://simpleicons.org/)
-- [Jahir's Blueprint](https://github.com/jahirfiquitiva/Blueprint) Android dashboard to create the icon pack APK.
-
 ## Disclaimer & Copyright
 
-All trademarks, logos, and brand names featured in this repository are the property of their respective owners (including, but not limited to, Netflix, Disney, Amazon, Apple, Spotify, and Google). The assets provided here are independent, fan-made creations—combining official brand marks with neutral backdrops—designed strictly for personal customization within home media setups.
+All trademarks, logos, and brand names featured in this repository are the property of their respective owners. The assets provided here are independent, fan-made creations—combining official brand marks with neutral backdrops—designed strictly for personal customization within personal setups.
 
 - Ownership: No claim of ownership is made over the original logos or intellectual property utilized in these graphics.
 - Affiliation: This project is entirely independent. It is not officially endorsed, sponsored, or affiliated with any of the companies or brands represented.
