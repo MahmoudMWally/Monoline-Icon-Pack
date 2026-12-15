@@ -3,6 +3,8 @@
 Hi everybody, I've been self-hosting for a while now, and I absolutely love it, so I wanted to share something small with you. It's a few icons for services and bookmarks you could use if you like.
 I created them to match my dashboard style. They work better on dark backgrounds; all icons are based on the originals' shape and colors. While these are created for my homelab dashboard, they are offered in multiple formats and work with pretty much everything.
 
+* I'm a graphic designer, not a coder, and this is my first ever Git so sorry if there is problems.
+
 ## Preview
 
 ![Alt text](https://github.com/MahmoudMWally/Monoline-Icon-Pack/blob/main/preview_1.png)
@@ -13,7 +15,7 @@ The icons are in multiple formats so you can use them in whatever you want.
 
 ## Features:
 
-* Multiple formats support.
+* Multiple format support.
 * Unified design in the monoline in colors.
 * Works better on a dark background.
 
