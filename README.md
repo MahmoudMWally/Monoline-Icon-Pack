@@ -7,7 +7,9 @@ I created them to match my dashboard style. They work better on dark backgrounds
 
 ## Preview
 
+![Alt text](https://github.com/MahmoudMWally/Monoline-Icon-Pack/blob/main/preview_3.png)
 ![Alt text](https://github.com/MahmoudMWally/Monoline-Icon-Pack/blob/main/preview_1.png)
+![Alt text](https://github.com/MahmoudMWally/Monoline-Icon-Pack/blob/main/preview_2.png)
 
 ## How to install:
 
@@ -21,7 +23,7 @@ The icons are in multiple formats so you can use them in whatever you want.
 
 ## Icon requests
 
-Feel free to submit an issue with an icon request. The current list of supported icons and be found [here](https://github.com/).
+Feel free to submit an issue with an icon request. The current list of supported icons and be found [here](https://github.com/MahmoudMWally/Monoline-Icon-Pack/blob/main/ICONS-LIST.md).
 
 ## Design process & sources
 
