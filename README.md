@@ -13,7 +13,7 @@ The icons are in multiple formats so you can use them in whatever you want.
 
 ## Features:
 
-* Developed specifically for Android/Google TV and custom launcher environments (Projectivy Launcher, etc.).
+* Multiple formats support.
 * Unified design in the monoline in colors.
 * Works better on a dark background.
 
