@@ -5,7 +5,7 @@ I created them to match my dashboard style. They work better on dark backgrounds
 
 ## Preview
 
-![Alt text]([https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2Fxbilj0sg0k7i1.gif](https://github.com/))
+![Alt text](https://github.com/MahmoudMWally/Monoline-Icon-Pack/blob/main/preview_1.png)
 
 ## How to install:
 
